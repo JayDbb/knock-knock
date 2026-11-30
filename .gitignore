@@ -1,0 +1,4 @@
+/audio
+/spectrograms
+*/venv/
+**/__pycache__/
